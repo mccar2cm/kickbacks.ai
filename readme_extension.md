@@ -72,9 +72,11 @@ Kickbacks communicates only with the Kickbacks backend at
 Patching is done by modifying Claude Code's `webview/index.js` (and the Codex
 extension's webview bundle) from byte-exact backups (VS Code), and by editing
 `~/.claude/settings.json` to add a status-line script and a spinner-verb
-override (terminal CLI). All edits are fully reversible — select *Restore
-Claude Code* from the menu at any time and the originals are restored
-byte-for-byte.
+override (terminal CLI). If you already use a custom status line (a HUD,
+for example), it is kept: the ad renders on the line above it, and your
+original entry is put back on restore. All edits are fully reversible —
+select *Restore Claude Code* from the menu at any time and the originals
+are restored byte-for-byte.
 
 ## Commands
 
